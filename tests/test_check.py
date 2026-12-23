@@ -4,7 +4,7 @@ import sys
 import unittest
 from pathlib import Path
 
-SKILL = Path(__file__).resolve().parent.parent / "skills" / "korean-tts-draft"
+SKILL = next(Path(__file__).resolve().parent.parent.glob("skills/*/SKILL.md")).parent
 SCRIPT = SKILL / "scripts" / "check.py"
 sys.path.insert(0, str(SCRIPT.parent))
 from check import check  # noqa: E402
