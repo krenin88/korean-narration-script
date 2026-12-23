@@ -1,5 +1,5 @@
 ---
-name: korean-tts-draft
+name: korean-narration-script
 description: 자막용 한국어 원고를 TTS 낭독 문구로 바꿉니다. 한국어 대본, 내레이션, 더빙, TTS 원고를 만들거나 음성 합성에 넣기 전에 숫자 읽기, 두음 법칙, 된소리를 점검할 때 사용합니다.
 ---
 

@@ -1,6 +1,6 @@
-# korean-tts-draft
+# korean-narration-script
 
-자막용 한국어 원고를 TTS 낭독 문구로 바꾸는 에이전트 스킬입니다. 낭독 문구에 남은 숫자, 영문, 기호를 찾는 검사 스크립트가 함께 들어 있습니다.
+숫자, 두음 법칙, 된소리까지. 한국어 TTS가 자연스럽게 읽는 대본을 만듭니다. 자막용 한국어 원고를 TTS 낭독 문구로 바꾸는 에이전트 스킬입니다. 낭독 문구에 남은 숫자, 영문, 기호를 찾는 검사 스크립트가 함께 들어 있습니다.
 
 ## 하는 일
 
@@ -9,7 +9,7 @@
 - 두음 법칙 표기를 확인하고, 필요한 낱말만 된소리로 적습니다.
 - 자막/낭독 표, 복사용 낭독 전문, 확인 필요 목록을 냅니다.
 
-규칙과 근거는 [reading-rules.md](skills/korean-tts-draft/references/reading-rules.md)에 있습니다.
+규칙과 근거는 [reading-rules.md](skills/korean-narration-script/references/reading-rules.md)에 있습니다.
 
 ## 예시
 
@@ -26,7 +26,7 @@
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r skills/korean-tts-draft ~/.claude/skills/
+cp -r skills/korean-narration-script ~/.claude/skills/
 ```
 
 ## 검사 스크립트
@@ -34,8 +34,8 @@ cp -r skills/korean-tts-draft ~/.claude/skills/
 Python 3만 있으면 됩니다. 추가 패키지는 없습니다.
 
 ```bash
-python3 skills/korean-tts-draft/scripts/check.py 원고.md
-echo "기준금리 2.75%" | python3 skills/korean-tts-draft/scripts/check.py
+python3 skills/korean-narration-script/scripts/check.py 원고.md
+echo "기준금리 2.75%" | python3 skills/korean-narration-script/scripts/check.py
 ```
 
 - 마크다운 표에 `낭독` 칸이 있으면 그 칸만 검사합니다. 표 밖의 글은 보지 않습니다.
